@@ -1,0 +1,4 @@
+{
+    "persona1": {"frase": "¡Hola persona uno! Feliz Navidad.", "cancion": "musica/persona1.mp3"},
+    "persona2": {"frase": "¡Bienvenida, persona dos!", "cancion": "musica/persona2.mp3"}
+}

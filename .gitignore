@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+fotos/
+caras_codificadas.dat
+personas.json
+musica/
+sfx/
+
+.vscode/
+*.code-workspace
